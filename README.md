@@ -2,7 +2,9 @@
 
 Ready-queue runs for [kata](https://github.com/kenn-io/kata) in [omp](https://github.com/can1357/oh-my-pi): subagent fan-out on task branches and a recursive merge back into one integration branch.
 
-This plugin is prompt text only: a skill for planning kata issues and a slash command that executes them. Everything else about kata in omp comes from [kata-plugin](https://github.com/Dangerboi/kata-plugin/blob/main/docs/reference/oh-my-pi.md) (`@dangerboi/kata-omp`), which this plugin requires: the agent contract, per-agent identity, issue assignment for subagents, the inbox, attention, the `/kata` command, and the refusal of kata refs in repository content.
+This plugin is a layer on top of [kata-plugin](https://github.com/Dangerboi/kata-plugin) (`@dangerboi/kata-omp`), which it requires. It is prompt text only: a skill for planning kata issues and a slash command that executes them. Everything else about kata in omp comes from kata-plugin (see its [omp reference](https://github.com/Dangerboi/kata-plugin/blob/main/docs/reference/oh-my-pi.md)): the agent contract, per-agent identity, issue assignment for subagents, the inbox, attention, the `/kata` command, and the refusal of kata refs in repository content.
+
+Earlier versions of this repository were a standalone omp extension that did those things itself. That extension is retired; its last state is on the `dev` branch. Use kata-plugin instead.
 
 ## Install
 
