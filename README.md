@@ -2,7 +2,7 @@
 
 Ready-queue runs for [kata](https://github.com/kenn-io/kata) in [omp](https://github.com/can1357/oh-my-pi): subagent fan-out on task branches and a recursive merge back into one integration branch.
 
-This plugin is prompt text only: one slash command and one skill. Everything else about kata in omp comes from [kata-plugin](https://github.com/Dangerboi/kata-plugin/blob/main/docs/reference/oh-my-pi.md) (`@dangerboi/kata-omp`), which this plugin requires: the agent contract, per-agent identity, issue assignment for subagents, the inbox, attention, the `/kata` command, and the refusal of kata refs in repository content.
+This plugin is prompt text only: a skill for planning kata issues and a slash command that executes them. Everything else about kata in omp comes from [kata-plugin](https://github.com/Dangerboi/kata-plugin/blob/main/docs/reference/oh-my-pi.md) (`@dangerboi/kata-omp`), which this plugin requires: the agent contract, per-agent identity, issue assignment for subagents, the inbox, attention, the `/kata` command, and the refusal of kata refs in repository content.
 
 ## Install
 
@@ -30,7 +30,7 @@ The run works on a local-only integration branch `kata/<run>`, named for the the
 
 ## `kata` skill
 
-`skills/kata/SKILL.md` carries the same branch layout and briefing rules for delegated kata work outside a full `/kata-run`.
+`skills/kata/SKILL.md` is for planning: how to break a goal into kata issues that `/kata-run` can execute. It covers cutting work into issues that fit one task branch, writing a body a subagent can work from alone, ordering with `--blocked-by`, grouping under a parent, labeling a plan so a run can select it, and what to do when two parallel issues change the same file.
 
 ## Limits
 
