@@ -1,7 +1,7 @@
 {
   "name": "omp-kata",
-  "version": "0.2.0",
-  "description": "Ready-queue runs for kata in omp: subagent fan-out on task branches and recursive merge, layered on kata-plugin",
+  "version": "0.1.0",
+  "description": "Ready-queue runs for kata in omp: subagent fan-out on task branches, a review gate, and recursive merge, layered on kata-plugin",
   "license": "MIT",
   "files": [
     "skills",
@@ -13,6 +13,6 @@
     "kata"
   ],
   "omp": {
-    "description": "Ready-queue runs for kata in omp: subagent fan-out on task branches and recursive merge, layered on kata-plugin"
+    "description": "Ready-queue runs for kata in omp: subagent fan-out on task branches, a review gate, and recursive merge, layered on kata-plugin"
   }
 }

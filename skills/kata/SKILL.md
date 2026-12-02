@@ -40,7 +40,9 @@ The body is the subagent's whole specification. Write, in this order:
 3. **Change**: the steps or the interface, as exact as you know them. Names, signatures and values that another
    issue depends on are fixed here, word for word the same in both bodies.
 4. **Not in scope**: what a neighbouring issue does, described in words, so the subagent leaves it alone.
-5. **Acceptance**: the command to run and what it must show. One the subagent can run in its worktree.
+5. **Acceptance**: the command to run and what it must show. One the subagent can run in its worktree. Write it as
+   separate items: the reviewer reports each item the diff does not meet. For a change in behavior, name a check
+   that fails on the integration branch today and passes afterwards, and list the behavior that must not change.
 
 A body that names the exact change (files, symbols, values) and needs no design can go to the cheap `sonic`
 subagent. Anything else goes to `task`. Say in the body when investigation is expected.
@@ -79,6 +81,8 @@ pick one:
 ## Delegating one issue outside a run
 
 Kata-plugin assigns an issue to a subagent only when its brief names the issue. Name its qualified ref
-`<project>#<short_id>` once in the brief, name no other issue there, and do not claim it yourself first. A brief
-for a subagent that works no issue (merge, review, investigation) contains no ref at all. For the branch
-layout, follow `/kata-run`.
+`<project>#<short_id>` in the brief, name no other issue there, and do not claim it yourself first. A brief
+for a subagent that works no issue (merge, review, investigation) contains no ref at all, also not inside pasted issue
+text. Keep the issue out of omp's `todo` list while it is delegated. For the branch layout, the review gate and where
+these rules override kata-plugin, follow `/kata-run`: the brief says "leave the Kata issue open", and you close the
+issue only after a `reviewer` passes it and you have run its acceptance yourself.
